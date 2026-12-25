@@ -28,6 +28,22 @@ I build production-structured **Privacy-Preserving AI**, **Explainable ML**, **T
 
 ---
 
+## ⭐ #2 Featured Project — AI Anomaly Agent
+
+### [Automated Business KPI Anomaly Detection & Root-Cause Analyst (`ai-anomaly-agent`)](https://github.com/Gauravb2110/ai-anomaly-agent)
+
+End-to-end **Excel / CSV KPI monitoring & alerting agent** that replaces static EDA notebooks with statistical anomaly detection, plain-English causal diagnosis, and automated HTML email alerts — **100% free offline execution** (with optional Ollama / Gemini Free Tier).
+
+- **Ensemble Anomaly Engine:** Combines **Rolling Modified Z-Score (MAD)**, **Weekday-Adjusted Seasonal Z-Scores**, and **Scikit-learn `IsolationForest`** with finite-sample scale correction and practical-significance filtering to prevent alert fatigue.
+- **Root-Cause & Impact Diagnosis:** Correlates simultaneous KPI shifts (e.g., *Checkout Error Rate `+1000.5%` → Conversion Rate `-58.3%` → `$-23,783` daily revenue impact*) into plain-English incident briefs and action checklists.
+- **Interactive UI & Automated Alerts:** **Streamlit + Plotly** dashboard (with timeline `▶ Replay`, sensitivity presets, and custom Excel/CSV upload), **CLI runner**, **HTML/SMTP email dispatcher**, **`6/6` pytest**, and **GitHub Actions CI**.
+
+| Live Streamlit Overview & Anomaly Timeline |
+|---|
+| ![AI Anomaly Agent Dashboard](https://raw.githubusercontent.com/Gauravb2110/ai-anomaly-agent/main/docs/dashboard_preview.png) |
+
+---
+
 ## Visual Project Gallery
 
 | Project | Highlights & Verified Outputs | Preview |
